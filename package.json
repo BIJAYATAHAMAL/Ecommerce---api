@@ -1,0 +1,28 @@
+{
+  "name": "mern-api",
+  "version": "1.0.0",
+  "description": "ecommerce API builton nodejs  and express  js",
+  "homepage": "https://github.com/BIJAYATAHAMAL/Ecommerce---api#readme",
+  "bugs": {
+    "url": "https://github.com/BIJAYATAHAMAL/Ecommerce---api/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BIJAYATAHAMAL/Ecommerce---api.git"
+  },
+  "license": "MIT",
+  "author": "bijayata",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node app.js",
+     "dev": ""
+  },
+  "dependencies": {
+    "date-fns": "^4.4.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
