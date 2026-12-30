@@ -1,7 +1,7 @@
 /**
  * fs: file system module of node.js
  * used for file operations
- * create,update,delete,read files and folders
+ * create,update,delete,read files and folders CURD operations in file
  * synchronous  : blocking operation 
  * asynchronous : non-blocking operation
 */ 
