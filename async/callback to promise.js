@@ -5,6 +5,7 @@ import fs from "node:fs/promises";
 
 
 // new promise.all[]
+// to add many promise in one 
 
 async function fetchData(){
     try{
@@ -21,6 +22,7 @@ async function fetchData(){
     }
     catch(error){
         console.log(error);
+
 
 
     }
