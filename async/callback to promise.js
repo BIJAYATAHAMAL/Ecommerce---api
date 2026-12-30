@@ -4,7 +4,7 @@ import fs from "node:fs/promises";
 
 
 
-
+// new promise.all[]
 
 async function fetchData(){
     try{
