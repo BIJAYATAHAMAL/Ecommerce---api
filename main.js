@@ -3,6 +3,8 @@
 // const {square}= require("./utils.js");
 // using  module command    
 import sum,{square} from "./utils.js";
+import {format} from "date-fns";
+
 
 // read file
 
@@ -17,3 +19,4 @@ fs.readFile("./note.text","utf-8",(error,data) => {
 
 console.log(square(6));
 console.log(sum(9,7));
+console.log(format("2027/01/01","MMMM dd,yyyy"));
