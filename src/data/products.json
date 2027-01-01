@@ -1,0 +1,26 @@
+[
+    {
+        "id":1,
+        "name":"iphone 16",
+        "price": 189000
+    },
+
+    {
+        "id":2,
+        "name":"iphone 17",
+        "price": 250000
+    },
+
+    {
+        "id":3,
+        "name":"iphone 12",
+        "price": 89000
+    },
+
+    {
+        "id":4,
+        "name":"iphone 13",
+        "price": 99000
+    }
+
+]
